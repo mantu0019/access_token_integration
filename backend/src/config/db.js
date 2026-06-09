@@ -3,6 +3,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 
+
 const connectDB = async ()=>{
   try {
     
@@ -10,11 +11,10 @@ const connectDB = async ()=>{
      console.log("connect to database")
 
 
-  } catch (error) {
-    console.log("connecting failed from db",error)
+  }  catch (error) {
+     console.log("connecting failed from db",error)
   }
-
-
+ 
 }
 
 
